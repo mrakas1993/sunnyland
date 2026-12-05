@@ -21,9 +21,9 @@ public class PlatformMove : MonoBehaviour
         transform.position = Vector3.MoveTowards(transform.position, targetPos, speed*Time.deltaTime);
 
         //Если доехали до цели - меняем направление
-        if(transform.position == targetPos)
+        if (transform.position == targetPos)
         {
-            if(targetPos == finishPoint.position)
+            if (targetPos == finishPoint.position)
             {
                 targetPos = startPoint.position;
             }
